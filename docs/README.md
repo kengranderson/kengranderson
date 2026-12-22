@@ -9,6 +9,7 @@ Start with [status.md](status.md), then the newest handoff. Agents: read them be
 
 | Document | Read it to |
 |---|---|
+| [handoffs/claude/2026-12-22-work-records/](handoffs/claude/2026-12-22-work-records/README.md) | Draft records of all Ken's work, decisions, open questions and how to continue the capture. |
 | [status.md](status.md) | **Where things stand now:** snapshot, in-progress work, next action, agent activity log (canonical). |
 | [workstation-setup.md](workstation-setup.md) / [dev-environment.json](dev-environment.json) | Set up and check a development computer (Dell Windows first). |
 | [project-overview.md](project-overview.md) | Architecture, repository and database inventory, dependencies (the root README is Ken's GitHub profile). |

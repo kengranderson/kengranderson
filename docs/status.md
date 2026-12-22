@@ -98,6 +98,13 @@ No other open pull requests (checked 2026-10-27). Everything except the missing 
 
 ## Agent Activity Log
 
+### 2026-12-22 — Claude Code (cloud session)
+
+- **Branch:** `claude/project-thread-ywqqie` (pull request to `develop`).
+- **Activity:** Added draft work records and a handoff in [handoffs/claude/2026-12-22-work-records/](handoffs/claude/2026-12-22-work-records/README.md). Documentation only.
+- **Verification:** all 87 timeline entries mapped; relations resolve. Facts not verified.
+- **Next:** Ken reviews and continues the capture conversation.
+
 ### 2026-10-27T15:15:00Z — Claude Code (cloud session)
 
 - **Branch:** `claude/project-thread-bhs65u` = `master` `6850417` + `docs/redesign-handoff` `4c6268c` (fast-forward) + this session's commits (see the pull request).

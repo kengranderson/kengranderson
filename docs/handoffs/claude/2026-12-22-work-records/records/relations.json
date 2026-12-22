@@ -1,0 +1,92 @@
+[
+  {
+    "from": "blackfacts-reboot-2017",
+    "type": "part_of",
+    "to": "blackfacts97"
+  },
+  {
+    "from": "blackfacts97",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "news",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "diversitywidgets",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "blackfactsminute",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "blackfacts-for-schools",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "diversityschoolhouse",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "hbcu-showcase",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "350years-2021",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "black-fact-of-the-day",
+    "type": "part_of",
+    "to": "blackfacts"
+  },
+  {
+    "from": "roxbury",
+    "type": "evolved_from",
+    "to": "ica"
+  },
+  {
+    "from": "diversityschoolhouse",
+    "type": "evolved_from",
+    "to": "blackfacts-for-schools"
+  },
+  {
+    "from": "350years-2021",
+    "type": "evolved_from",
+    "to": "350years"
+  },
+  {
+    "from": "my-bed-stuy",
+    "type": "built_on",
+    "to": "sankore-cis"
+  },
+  {
+    "from": "blackfacts97",
+    "type": "built_by",
+    "to": "inner-city-software"
+  },
+  {
+    "from": "linknyc-2023",
+    "type": "about",
+    "to": "blackfacts"
+  },
+  {
+    "from": "linknyc-juneteenth",
+    "type": "about",
+    "to": "blackfacts"
+  },
+  {
+    "from": "linknyc-2024",
+    "type": "about",
+    "to": "blackfacts"
+  }
+]
