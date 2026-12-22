@@ -1,0 +1,44 @@
+{
+  "kind": [
+    "client-software",
+    "client-website",
+    "content-series",
+    "desktop-software",
+    "family",
+    "online-community",
+    "own-product",
+    "proposal"
+  ],
+  "themes": [
+    "black-history",
+    "civic",
+    "community",
+    "economic-development",
+    "education",
+    "environment",
+    "government",
+    "health"
+  ],
+  "served": [
+    "bed-stuy",
+    "boston",
+    "businesses",
+    "nonprofits",
+    "roxbury",
+    "saint-lucia",
+    "schools"
+  ],
+  "ownership": [
+    "own",
+    "co-owned",
+    "client",
+    "unknown"
+  ],
+  "status": [
+    "live",
+    "maintained",
+    "archived",
+    "proposed",
+    "unknown"
+  ]
+}

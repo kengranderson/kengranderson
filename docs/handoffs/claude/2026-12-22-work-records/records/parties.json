@@ -1,0 +1,21 @@
+[
+  {
+    "id": "inner-city-software",
+    "type": "party",
+    "title": "Inner-City Software",
+    "other_names": [],
+    "subtitle": "Brains in the 'Hood",
+    "source_text": "\"Inner-City Software (code for Black Software Company) was established with the goal of 'Bringing Communities of Color into the Information Age,' and I sought out opportunities to create products and deliver technology services towards that objective. In 1992, the Boston Public Library published a book by Boston-area historian Robert Hayden titled 'African Americans in Boston: More Than 350 Years,' and a year or 2 later, I started negotiating with them to get the rights to digitize the text and images of the book as a searchable CD-ROM program, with the goal of giving it away to the Boston Public School system.",
+    "evidence": [
+      "images/highlights/icslogo.png",
+      "images/highlights/icsweb.jpg",
+      "images/highlights/grpicon-page.jpg"
+    ],
+    "source": "highlights.json 1992/ics",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "party_type": "company",
+    "founded": 1992
+  }
+]

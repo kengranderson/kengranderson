@@ -1,0 +1,1482 @@
+[
+  {
+    "id": "keymapper",
+    "type": "project",
+    "title": "KeyMapper",
+    "other_names": [],
+    "subtitle": "Windows Control Panel Keyboard Utility Applet",
+    "source_text": "Former German rocker Mike Neumann was selling a Windows Multilingual Fonts package through an Arizona company named Data-Cal, and used a shareware Windows font creation utility of mine (this was before TrueType) to convert his fonts. Mike contacted me, and got Data-Cal to hire me remotely to build a Control Panel applet that worked with his fonts.",
+    "evidence": [
+      "images/highlights/KeyMapper-Front.jpg"
+    ],
+    "source": "highlights.json 1991/keymapper",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1991,
+    "end_year": null,
+    "kind": "desktop-software",
+    "themes": [],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "nodos",
+    "type": "project",
+    "title": "NoDOS",
+    "other_names": [],
+    "subtitle": "Windows Desktop Utility",
+    "source_text": "My second shareware program was called NoDOS, and it customized the Windows 3.0 Program Manager to display DOS programs like WordPerfect and Lotus 1-2-3 as different, customizable icons rather than them all displaying as the same gray 'DOS' icon when you switched out of them back into Windows. Data-Cal bought and packaged NoDOS from me and paid me a royalty for units sold through their catalog.",
+    "evidence": [
+      "images/highlights/NoDOS-Front.jpg",
+      "images/highlights/NoDOS-Back.jpg"
+    ],
+    "source": "highlights.json 1991/nodos",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1991,
+    "end_year": null,
+    "kind": "desktop-software",
+    "themes": [],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "yomama",
+    "type": "project",
+    "title": "The Yo Mama Snaps Program",
+    "other_names": [],
+    "subtitle": "Windows Desktop Utility",
+    "source_text": "The Yo Mama Snaps Program was a silly way to keep myself motivated to trudge through learning how to be a better C/C++ developer. I took a set of jokes and made a little Windows 3.1 program that had scores of jokes available at the click of a button jokes that were both categorized and rated, so you could omit the more offensive ones from ever appearing as you wished. The program is still described and downloadable from http://www.pimpdaddy.com/yomama/yomama-program.shtml",
+    "evidence": [
+      "images/highlights/yo-momma-jokes-program-screen.gif"
+    ],
+    "source": "highlights.json 1992/yomama",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1992,
+    "end_year": null,
+    "kind": "desktop-software",
+    "themes": [],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "grpicon",
+    "type": "project",
+    "title": "GrpIcon",
+    "other_names": [],
+    "subtitle": "Windows Desktop Utility",
+    "source_text": "My third and final shareware program, GrpIcon (pronounced 'Group-Icon') picked up where NoDOS left off by customizing the Program Groups insode the Windows Program Manager, which was not built into Windows 3.1. GrpIcon was picked up by PC Magazine Editor Brian Livingston, and included in his book Windows Gizmos, which was sold in book stores and CompUSAs across the USA. It also ended up in at least one other book, Shareware Icones from France, which showed up in the mail one day. Windows Gizmos printed the entire Help file verbatim, including inspirational acknowledgements that were not only unapologetically black, but controversial to many. Nevertheless, over 2000 people registered GrpIcon at $20 each, so I quit my QA testing job that was paying me $43,000 a year and started doing my own thing full time.",
+    "evidence": [
+      "images/highlights/gizmos.jpg",
+      "images/highlights/Icones-Front.jpg",
+      "images/highlights/Icones-Back.jpg",
+      "images/highlights/gizmos1.jpg",
+      "images/highlights/gizmos2.jpg",
+      "images/highlights/gizmos3.jpg"
+    ],
+    "source": "highlights.json 1992/grpicon",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1992,
+    "end_year": null,
+    "kind": "desktop-software",
+    "themes": [],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "350years",
+    "type": "project",
+    "title": "350 Years of History (CD-ROM)",
+    "other_names": [
+      "African Americans in Boston: More Than 350 Years"
+    ],
+    "subtitle": "CD-ROM Windows Desktop Educational Program",
+    "source_text": "\"I reasoned that the most practical way to generate interest in the black community about technology was to create culturally relevant software. My first idea for a black software product was a screen saver featuring photos and audio clips from Malcolm X, but after creating a prototype, I abandoned the idea because the size of audio files was too impractical to deliver via diskettes, and CDs were too expensive for just a screen saver, and I did not have any ideas on how to contact Malcolm’s family, nor knew anyone who I felt could negotiate use of the material without coming out of pocket for a product that was before its time and more to expose people to the idea of black software than something that any real market research would have found a market for.",
+    "evidence": [
+      "P7yQ-CBORKo",
+      "0UOIPTglcaw",
+      "images/highlights/350years.jpg",
+      "images/highlights/350years.gif",
+      "images/highlights/banner1.jpg",
+      "images/highlights/banner2.jpg",
+      "images/highlights/banner3.jpg",
+      "images/highlights/bannerad-1.jpg",
+      "images/highlights/icsnew1.jpg",
+      "images/highlights/boston-globe-1995.jpg",
+      "images/highlights/lizwalker.jpg",
+      "images/highlights/nyt3.jpg"
+    ],
+    "source": "highlights.json 1995/350years",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1995,
+    "end_year": null,
+    "kind": "desktop-software",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "blackside",
+    "type": "project",
+    "title": "Blackside Productions",
+    "other_names": [],
+    "subtitle": "Creators of ‘Eyes On The Prize’",
+    "source_text": "For several years, Inner-City Software did Blackside's web sites that promoted their documentaries and the business operations they created behind some of them, like 'Breakthrough: The Changing Face of Science in America,' which featured scientists of color and had curricula products marketed to educational institutions.",
+    "evidence": [
+      "images/highlights/breakthrough.jpg",
+      "images/highlights/blackside.jpg",
+      "images/highlights/immaw.jpg"
+    ],
+    "source": "highlights.json 1996/blackside",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1996,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "bbo",
+    "type": "project",
+    "title": "Boston Blacks Online",
+    "other_names": [],
+    "subtitle": "Over 6000 Stong, from Coast to Coast and More",
+    "source_text": "\"Although email based, BBO was a precursor to social networks like Facebook, where active, and often spirited debate could be found any hour of the day or night. While my view into BBO was that of the moderator (aka Usually Benevolent Dictator), I have been told that BBO was responsible for a variety of friendships and business deals, as well as a few marriages and babies, and in recent years, I have had several people I never met in person then come up to me and thank me for introducing them to the online world via BBO.",
+    "evidence": [],
+    "source": "highlights.json 1996/bbo",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1996,
+    "end_year": null,
+    "kind": "online-community",
+    "themes": [
+      "community"
+    ],
+    "served": [
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "ica",
+    "type": "project",
+    "title": "Roxbury.com 1.0",
+    "other_names": [
+      "Inner City Access"
+    ],
+    "subtitle": "Urban Community Web Sites",
+    "source_text": "\"By 1996, the Internet was making inroads from the nerdverse to the rest of the world, so I looked for all of the local black tech folks I could find, and asked them to help me collect information about local businesses and organizations and put Boston’s communities of color on the digital map at the Urls I registered at Roxbury.com, Dorchester.com and Mattapan.com.",
+    "evidence": [
+      "vnHePmZbYLM",
+      "fEYtaZIVUe8",
+      "images/highlights/bay-state-banner-1996.jpg",
+      "images/highlights/be1996.jpg",
+      "images/highlights/ica.gif",
+      "images/highlights/ica1.png",
+      "images/highlights/ica1.jpg",
+      "images/highlights/ica2.jpg",
+      "images/highlights/ica3.jpg",
+      "images/highlights/ica4.png",
+      "images/highlights/ica5.png"
+    ],
+    "source": "highlights.json 1996/ica",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1996,
+    "end_year": null,
+    "kind": "online-community",
+    "themes": [
+      "community",
+      "economic-development"
+    ],
+    "served": [
+      "roxbury",
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "mmm",
+    "type": "project",
+    "title": "Million Man March Local Organizing Committee",
+    "other_names": [],
+    "subtitle": "Proposal to Connect the Local Organizing Committees Nationally",
+    "source_text": "The MMM Local Organizing Committees that formed after the 1995 Million Man March met on a quarterly basis in several locations across the country, and back in these days of expensive long distance phone costs, did not communicate much even at a regional level. I proposed to connect the LOCs across the country for free by setting up email listservs and web sites for them. I got my proposal as far as the Chicago Baptist minister who was running the organization, but I think that his lack of understanding of the idea (despite the pictures in the proposal) prevented him from understanding what a sea change this could have brought to activist communication across the nation.",
+    "evidence": [
+      "images/highlights/mmmprop.jpg"
+    ],
+    "source": "highlights.json 1996/mmm",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1996,
+    "end_year": null,
+    "kind": "proposal",
+    "themes": [
+      "civic",
+      "community"
+    ],
+    "served": [
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "proposed",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "blackfacts97",
+    "type": "project",
+    "title": "BlackFacts.com",
+    "other_names": [
+      "Black Facts Online"
+    ],
+    "subtitle": "The Internet's First Black History Database",
+    "source_text": "Originally started as Inner-City Software's 1997 Black Community Technology Awareness project, Blackfacts.com is the world's first online Black History database and the only one that has been running continuously from its launch in February 1997 to the present day. The #1 Google search result for 'black facts,' blackfacts.com has served hundreds of millions of Black Facts to millions of visitors across the globe.",
+    "evidence": [
+      "images/highlights/bfo.jpg",
+      "images/highlights/bfoscreen.gif",
+      "images/highlights/blackfacts-now.jpg"
+    ],
+    "source": "highlights.json 1997/blackfacts97",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1997,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "cbcf",
+    "type": "project",
+    "title": "Congressional Black Caucus Foundation Web Site",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "I was a panelist on the 1995 CBCF Conference workshop 'Towards Inclusive Software,' and hosted the CBCF web site for a couple of years.",
+    "evidence": [
+      "images/highlights/cbcf.jpg"
+    ],
+    "source": "highlights.json 1998/cbcf",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1998,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "civic"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "blackpages",
+    "type": "project",
+    "title": "New England Black Pages",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Another First, the New England Black Pages was the Internet's first Searchable Black Business Directory, which listed businesses in several New England states.",
+    "evidence": [
+      "images/highlights/blackpages.jpg"
+    ],
+    "source": "highlights.json 1998/blackpages",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1998,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [
+      "economic-development"
+    ],
+    "served": [
+      "businesses"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "tbf",
+    "type": "project",
+    "title": "The Boston Foundation Web Site",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/tbf.jpg"
+    ],
+    "source": "highlights.json 1998/tbf",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1998,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [],
+    "served": [
+      "boston",
+      "nonprofits"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "ezinfo",
+    "type": "project",
+    "title": "EZ-Info",
+    "other_names": [
+      "Boston's Empowerment Zone",
+      "Easy Info"
+    ],
+    "subtitle": "Online Directory of Busineses throughout Boston's Emppowerment Zone",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/ezinfo.jpg",
+      "images/highlights/gorepic1.jpg",
+      "images/highlights/empzone.jpg"
+    ],
+    "source": "highlights.json 1999/ezinfo",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1999,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "economic-development"
+    ],
+    "served": [
+      "boston",
+      "businesses"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "aftermeeting",
+    "type": "project",
+    "title": "AfterMeeting.com",
+    "other_names": [],
+    "subtitle": "Post Conference Professional Networking Site",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/aftermeeting.jpg"
+    ],
+    "source": "highlights.json 2000/aftermeeting",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2000,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "airbeat",
+    "type": "project",
+    "title": "AirBeat",
+    "other_names": [],
+    "subtitle": "Monitoring and Publishing Air Quality Data in Roxbury Since 2000",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/airbeat.png",
+      "images/highlights/nescaum.jpg",
+      "images/highlights/airbeat-site.jpg"
+    ],
+    "source": "highlights.json 2000/airbeat",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2000,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "environment",
+      "health"
+    ],
+    "served": [
+      "roxbury"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "baystatebanner",
+    "type": "project",
+    "title": "Bay State Banner",
+    "other_names": [],
+    "subtitle": "Boston's Black Newspaper - One of a Fraction Online in 2001 with Our Online Publishing System",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/banner.jpg",
+      "images/highlights/baystatebanner.jpg"
+    ],
+    "source": "highlights.json 2001/baystatebanner",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2001,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "community"
+    ],
+    "served": [
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "boca",
+    "type": "project",
+    "title": "Boston Oil Consumers Alliance",
+    "other_names": [],
+    "subtitle": "Helping Folks Go Green a Decade Before It Was a 'Thing'",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/boca.jpg"
+    ],
+    "source": "highlights.json 2001/boca",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2001,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "environment"
+    ],
+    "served": [
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "bpon",
+    "type": "project",
+    "title": "Boston Parent Organizing Network",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "The Boston Parent Organizing Network (BPON) supports and advocates for the improvement of the Boston Public Schools. Every day, parents, and community members are getting involved at every level, from meeting with a child’s teacher to helping shape major policy decisions. They are helping to change the culture of education in Boston into a richly diverse and democratic one.",
+    "evidence": [
+      "images/highlights/bpon.jpg"
+    ],
+    "source": "highlights.json 2001/bpon",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2001,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "education",
+      "civic"
+    ],
+    "served": [
+      "boston",
+      "nonprofits"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "nmef",
+    "type": "project",
+    "title": "Nellie Mae Education Foundation",
+    "other_names": [],
+    "subtitle": "The Student Loan Folks",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/nmef.jpg",
+      "images/highlights/nmef1.jpg"
+    ],
+    "source": "highlights.json 2001/nmef",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2001,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "education"
+    ],
+    "served": [
+      "nonprofits"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "acp",
+    "type": "project",
+    "title": "Adam Clayton Powell web site",
+    "other_names": [],
+    "subtitle": "Created for the Family in conjunction with the program 'Keep The Faith'.",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/acp.jpg"
+    ],
+    "source": "highlights.json 2002/acp",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2002,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "black-history",
+      "civic"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "ehcdc",
+    "type": "project",
+    "title": "East Harbor Community Development Corporation",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/ehcdc.jpg"
+    ],
+    "source": "highlights.json 2002/ehcdc",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2002,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "community"
+    ],
+    "served": [
+      "nonprofits"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "nued",
+    "type": "project",
+    "title": "Northeastern University School of Education",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/nued.jpg"
+    ],
+    "source": "highlights.json 2002/nued",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2002,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "education"
+    ],
+    "served": [
+      "boston",
+      "schools"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "rachelabroms",
+    "type": "project",
+    "title": "Rachel Abroms Designs",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/rachelabroms.jpg"
+    ],
+    "source": "highlights.json 2002/rachelabroms",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2002,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "roxbury",
+    "type": "project",
+    "title": "Roxbury.com 2.0",
+    "other_names": [
+      "Roxbury.com"
+    ],
+    "subtitle": "Once again WAY ahead of its time, I put the neighborhood of Roxbury online with a world-class online community presence that could still be current today.",
+    "source_text": null,
+    "evidence": [
+      "kocxeo1Txk0",
+      "images/highlights/roxbury.jpg",
+      "images/highlights/roxbury-herald.jpg",
+      "images/highlights/roxbury-proclamation.jpg",
+      "images/highlights/herald2002.jpg",
+      "images/highlights/rox-lead.jpg",
+      "images/highlights/rox-events.jpg",
+      "images/highlights/rox-business.jpg",
+      "images/highlights/rox-news.jpg",
+      "images/highlights/rox-discussions.jpg",
+      "images/highlights/rox-events2.jpg",
+      "images/highlights/2002 - roxbury-presentation-grandopening2.ppsx",
+      "images/highlights/roxbury-self-running-promo.pps"
+    ],
+    "source": "highlights.json 2002/roxbury",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2002,
+    "end_year": null,
+    "kind": "online-community",
+    "themes": [
+      "community",
+      "economic-development"
+    ],
+    "served": [
+      "roxbury"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "wayland",
+    "type": "project",
+    "title": "Wayland Diversity Network",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/wayland.jpg"
+    ],
+    "source": "highlights.json 2002/wayland",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2002,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "community"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "bizinsite",
+    "type": "project",
+    "title": "BizInSite",
+    "other_names": [],
+    "subtitle": "Economic development site for urban businesses in Ohio",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/bizinsite.jpg"
+    ],
+    "source": "highlights.json 2003/bizinsite",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2003,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "economic-development"
+    ],
+    "served": [
+      "businesses"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "bond",
+    "type": "project",
+    "title": "BOND (Boston Organization of Nutritionists and Dieticians of Color)",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/bond.jpg"
+    ],
+    "source": "highlights.json 2003/bond",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2003,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "health"
+    ],
+    "served": [
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "bostoncdc",
+    "type": "project",
+    "title": "Boston Economic Development Organizations",
+    "other_names": [],
+    "subtitle": "Providing Funding for Companies that Didn't Need It",
+    "source_text": "CDC of Boston, Community Business Network, Mass Micro Enterprise Coalition, Minority, Micro Enterprise, Small Business in Mass, and Urban Initiative Fund. Never got a dime of financing from any of them. I remember meeting with one of them and being told that they were looking for companies in the $8-$12 million in revenue range. I replied that if I had kind of revenue, I would not have been looking for financing.",
+    "evidence": [
+      "images/highlights/bostoncdc.jpg",
+      "images/highlights/cbn.jpg",
+      "images/highlights/mmec.jpg",
+      "images/highlights/msbm.jpg",
+      "images/highlights/uif.jpg"
+    ],
+    "source": "highlights.json 2003/bostoncdc",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2003,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "economic-development"
+    ],
+    "served": [
+      "boston",
+      "nonprofits"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "warp",
+    "type": "project",
+    "title": "Warp Portfolio Management Application",
+    "other_names": [],
+    "subtitle": "An intranet-based project portfolio management system built for a major insurance company. Could have been a major product if we had the connections.",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/warp.png"
+    ],
+    "source": "highlights.json 2003/warp",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2003,
+    "end_year": null,
+    "kind": "client-software",
+    "themes": [],
+    "served": [
+      "businesses"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "mobile",
+    "type": "project",
+    "title": "Mobile Affirmations",
+    "other_names": [],
+    "subtitle": "Positive Text Messages to Your Mobile Phone",
+    "source_text": "Created for a black tech entrepreneur friend and associate in Baltimore, Mobile Affirmations was a premium SMS service that enabled churches and other organizations to send daily positive messages on a subscription basis to their constituents.",
+    "evidence": [
+      "images/highlights/maffirmations.jpg"
+    ],
+    "source": "highlights.json 2005/mobile",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2005,
+    "end_year": null,
+    "kind": "client-software",
+    "themes": [
+      "community"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "stlucia",
+    "type": "project",
+    "title": "Government of Saint Lucia Web Site",
+    "other_names": [],
+    "subtitle": "The offical web site of the Government of Saint Lucia",
+    "source_text": "The GOSL web site enables the Government of Saint Lucia to deliver timely and accurate information regarding government announcements, forms and national news to its 180,000 citizens. Before the web site, residents would often risk 90-minute bus rides from one end of the island to the other to discover that a government office was closed that day.",
+    "evidence": [
+      "images/highlights/stlucia.png"
+    ],
+    "source": "highlights.json 2013/stlucia",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2014,
+    "end_year": null,
+    "kind": "client-website",
+    "themes": [
+      "government",
+      "civic"
+    ],
+    "served": [
+      "saint-lucia"
+    ],
+    "ownership": "unknown",
+    "status": "maintained",
+    "role": "Sole architect, developer and support since launch",
+    "technology": [],
+    "notes": [
+      "Ken confirmed 2014; timeline says 2013"
+    ]
+  },
+  {
+    "id": "news",
+    "type": "project",
+    "title": "Wakanda News Service",
+    "other_names": [],
+    "subtitle": "Global Black News Headlines from 200 Sources, across 35 Nations",
+    "source_text": "Our News Headlines services features headlines from Black and aligned online publications across the globe at https://blackfacts.com/news .",
+    "evidence": [
+      "images/highlights/news-animation.gif"
+    ],
+    "source": "highlights.json 2020/news",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2020,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [
+      "community"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "350years-2021",
+    "type": "project",
+    "title": "BlackFacts 350 Years of History Site",
+    "other_names": [],
+    "subtitle": "The Entire text and photos of the 350 Years of History book online!",
+    "source_text": "BlackFacts supports virtual sites that focus on niche groups or topics, so we put the entire book 'African Americans in Boston: More Than 350 Years' in a BlackFacts virtual site at https://blackfacts.com/350years",
+    "evidence": [
+      "images/highlights/350years-site.jpg"
+    ],
+    "source": "highlights.json 2021/350years",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2021,
+    "end_year": null,
+    "kind": "content-series",
+    "themes": [
+      "black-history"
+    ],
+    "served": [
+      "boston"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "diversitywidgets",
+    "type": "project",
+    "title": "Diversity Web Widgets",
+    "other_names": [],
+    "subtitle": "BlackFacts Diversity Web Widgets are an innovative and unique way for educational institutions and diversity-friendly companies to share information about the achievements of communities of color.",
+    "source_text": "The Widgets play our Diversity Videos on any web site with just 2 lines of code.",
+    "evidence": [
+      "images/highlights/widgets-animation.gif"
+    ],
+    "source": "highlights.json 2021/diversitywidgets",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2021,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "blackfactsminute",
+    "type": "project",
+    "title": "The World's Only Source of Online Black History Videos for Every Day of the Year",
+    "other_names": [],
+    "subtitle": "1-minute videos that cover a Black History Event for Every Calendar Day",
+    "source_text": "In keeping with our habit of being the Industry's most Prolific and Advanced Black Technology Innovators, BlackFacts recently finished our complete year's worth of videos for every day of the yesr, in a series called the black Facts Minute™.",
+    "evidence": [
+      "images/highlights/blackfacts-minute-animation.gif"
+    ],
+    "source": "highlights.json 2021/blackfactsminute",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2020,
+    "end_year": null,
+    "kind": "content-series",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": [
+      "Ken 2026-12-22 places the videos in 2020; timeline entry is 2021"
+    ]
+  },
+  {
+    "id": "blackfacts-for-schools",
+    "type": "project",
+    "title": "BlackFacts For Schools",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Our BlackFacts For Schools offering provides schools with full access to our growing collection of over 800 original Black History Videos in 13 series, including our 'Black Facts Minute' videos for every day of the year.",
+    "evidence": [
+      "jUDoAJBH_bg"
+    ],
+    "source": "highlights.json 2022/blackfacts-for-schools",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2022,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [
+      "schools"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "hbcu-showcase",
+    "type": "project",
+    "title": "HBCU Showcase Video Series (Coming Soon!)",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Videos, Historical Articles and Current News on all 102 US Historically Black Colleges and Universities",
+    "evidence": [
+      "FwOX0kHrcXQ"
+    ],
+    "source": "highlights.json 2022/hbcu-showcase",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2022,
+    "end_year": null,
+    "kind": "content-series",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [
+      "schools"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "diversityschoolhouse",
+    "type": "project",
+    "title": "Diversity Schoolhouse",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Diversity Schoolhouse™ is the 2023 update of BlackFacts For Schools, featuring a mobile-friendly Teacher's Portal that Empowers teachers to teach Black History and ethnic studies from any Internet connected device, from the smart boards on their school walls to the smartphones in their hands. Diversity Schoolhouse augments our 1500+ episode video library with classroom exercises, quizzes, writing prompts and teacher talking points, making it a powerful educator resource for creating classes for any day of the year within minutes. We have recently added 20-week Lesson Plans convering several centuries of African-American, Latin-American, Asian-American, Native American and Caribbean History, and are in 75 schools in 14 states across the USA.",
+    "evidence": [
+      "85Mgprzb1gQ",
+      "images/highlights/portal.jpeg",
+      "images/highlights/table-1.jpg",
+      "images/highlights/us-states.jpeg",
+      "images/highlights/testimonial1.jpeg",
+      "images/highlights/testimonial-1.jpeg",
+      "images/highlights/caribbean-course.jpeg",
+      "images/highlights/latino-course.jpeg",
+      "images/highlights/native-course.jpeg",
+      "images/highlights/chicago-ps.jpeg",
+      "images/highlights/nyc-approved.jpeg",
+      "images/highlights/dsh-ca.jpg",
+      "images/highlights/dsh-mn.jpg",
+      "images/highlights/dsh-ny.jpg"
+    ],
+    "source": "highlights.json 2023/diversityschoolhouse",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2023,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [
+      "schools"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": [
+      "Reach from Ken 2026-12-22; source_text still says 75"
+    ],
+    "reach": "100 schools in 14 states"
+  },
+  {
+    "id": "massrec",
+    "type": "project",
+    "title": "Massachusetts Recovery Education Collaborative (REC) Platform",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "The REC Platform is a custom Learning Management System used by over 1000 addiction recovery coaches in Massachusetts who have received online and offline recovery coach trainings. It is a multi-role based system that manages all aspects of the trainings from setup and facilitator assignment participant registration, custom workflows and more. The Platform is built on WordPress, with customizations done at plugin, code and database levels.",
+    "evidence": [
+      "images/highlights/rec-calendar.jpg"
+    ],
+    "source": "highlights.json 2024/massrec",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2024,
+    "end_year": null,
+    "kind": "client-software",
+    "themes": [
+      "health",
+      "education"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "ai-urban-impact",
+    "type": "project",
+    "title": "AI for Urban Community Impact: Empowering Change with Software Solutions",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "This initiative focuses on using software-based technology solutions to uplift low- to moderate-income urban communities. It highlights the importance of AI, showing how generative AI and advanced technologies can empower marginalized groups to create new business ventures, expand educational opportunities, and improve economic prospects. Unlike hardware-focused initiatives, this project emphasizes that impactful change can be achieved with minimal resources, making it accessible to communities often left behind by technological advances.",
+    "evidence": [
+      "images/highlights/AI_for_Urban_Community_Impact.pdf",
+      "images/highlights/AI_in_Classroom_Workshop.pdf",
+      "images/highlights/AI-4-Good-Workshop-Series-1-Pager.pdf"
+    ],
+    "source": "highlights.json Visionary Projects/ai-urban-impact",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": null,
+    "end_year": null,
+    "kind": "proposal",
+    "themes": [
+      "community",
+      "economic-development"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "proposed",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "civicchat",
+    "type": "project",
+    "title": "CivicChat: Transforming Civic Engagement with AI and Mobile Technologies",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "CivicChat is a mobile-first platform designed to educate and empower citizens to participate in their government. Through the use of AI, speech recognition, and multi-language support, CivicChat provides real-time insights on voting records, policy stances, and comparisons between elected officials and the user’s positions on key issues. Built with transparency in mind, CivicChat seeks to inspire informed civic engagement by making political education accessible to all, with the goal of promoting a thriving democracy.",
+    "evidence": [
+      "Megwnz6Ocdo",
+      "images/civicchat-demo.jpg",
+      "images/highlights/CivicChat_Funding.pdf"
+    ],
+    "source": "highlights.json Visionary Projects/civicchat",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": null,
+    "end_year": null,
+    "kind": "proposal",
+    "themes": [
+      "civic",
+      "government"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "voting-while-black",
+    "type": "project",
+    "title": "Voting While Black: Empowering Grassroots Political Engagement with AI",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Voting While Black is an innovative platform designed to engage grassroots organizations and help them mobilize their constituents using technology. Leveraging gamification and Artificial Intelligence (AI), the platform provides a dynamic environment where users can participate in political activities such as voter registration drives, candidate fundraising, and door-knocking campaigns. Organizations can track their progress and promote friendly competition to enhance political efficacy. The platform encourages meaningful participation, including initiatives like 'Souls to the Polls,' aimed at boosting voter turnout.",
+    "evidence": [
+      "THPNL_9rrm4"
+    ],
+    "source": "highlights.json Visionary Projects/voting-while-black",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": null,
+    "end_year": null,
+    "kind": "proposal",
+    "themes": [
+      "civic"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "say-their-names",
+    "type": "project",
+    "title": "Say Their Names: An Interactive Multimedia Memorial for Victims of State and Racial Violence",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Say Their Names is a powerful interactive memorial that allows visitors to honor victims of state and racial violence. Visitors can participate by recording themselves saying the names of victims and optionally adding locations to create an interactive map. The platform also features curated news articles about each victim's story, deepening the memorial experience. Through Timbuktu widget technology, these memorials can be displayed on 3rd party websites. In addition, Say Their Names can be used to fundraise for organizations such as the Innocence Project and National Action Network. A new 'StoryKeeper' Speech Recognition module, integrated with the Timbuktu Content Engine, powers this feature on BlackFacts.com and the Diversity Schoolhouse platform.",
+    "evidence": [
+      "images/highlights/saytheirnames.jpg"
+    ],
+    "source": "highlights.json Visionary Projects/say-their-names",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": null,
+    "end_year": null,
+    "kind": "proposal",
+    "themes": [
+      "civic",
+      "black-history"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "musa-marketplace",
+    "type": "project",
+    "title": "Musa Marketplace: Empowering Black and Minority Businesses with Advanced Technology",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Musa Marketplace is the latest e-commerce and online community business technology project from the BlackFacts team, who has been pioneering Black business directories online since 1998. Musa Marketplace is designed to empower Black and minority-owned businesses by enhancing their digital presence. It offers features for businesses without websites, integrating them with social media and promoting them on third-party sites. For businesses with existing web presences, Musa Marketplace supports advertising and e-commerce on external platforms. The marketplace is built with cutting-edge technology, including crypto-backed loyalty programs, location-based functionality, mobile-first design, multilingual speech recognition, and generative AI to create the most advanced, interactive, and intelligent business directory in the industry. While starting in the United States, the vision is to extend the platform throughout the diaspora, bringing businesses into the global digital economy.",
+    "evidence": [
+      "images/highlights/marketplace.gif",
+      "images/highlights/ica5.png",
+      "images/highlights/blackpages.jpg",
+      "images/highlights/empzone.jpg",
+      "images/highlights/ezinfo.jpg",
+      "images/highlights/gorepic1.jpg",
+      "images/highlights/bostoncdc.jpg",
+      "images/highlights/cbn.jpg",
+      "images/highlights/msbm.jpg",
+      "images/highlights/mmec.jpg",
+      "images/highlights/uif.jpg",
+      "images/highlights/roxbury-herald.jpg",
+      "images/highlights/rox-business.jpg",
+      "images/highlights/bizinsite.jpg",
+      "images/highlights/Ujamaa-Community-Platform.jpg",
+      "images/highlights/marketplace3.jpg"
+    ],
+    "source": "highlights.json Visionary Projects/musa-marketplace",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": null,
+    "end_year": null,
+    "kind": "proposal",
+    "themes": [
+      "economic-development"
+    ],
+    "served": [
+      "businesses"
+    ],
+    "ownership": "unknown",
+    "status": "proposed",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "blackfacts",
+    "type": "project",
+    "title": "BlackFacts",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [],
+    "source": "Ken, 2026-12-22: products linked under BlackFacts",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 1997,
+    "end_year": null,
+    "kind": "family",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "sankore-cis",
+    "type": "project",
+    "title": "Sankore Community Information System",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [],
+    "source": "Ken's homepage list, 2026-12-22",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": null,
+    "end_year": null,
+    "kind": "own-product",
+    "themes": [
+      "community"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "my-bed-stuy",
+    "type": "project",
+    "title": "My Bed-Stuy",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [],
+    "source": "Ken's homepage list, 2026-12-22",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2026,
+    "end_year": null,
+    "kind": "online-community",
+    "themes": [
+      "community"
+    ],
+    "served": [
+      "bed-stuy"
+    ],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": []
+  },
+  {
+    "id": "black-fact-of-the-day",
+    "type": "project",
+    "title": "Black Fact Of The Day™",
+    "other_names": [
+      "BFTOD"
+    ],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [],
+    "source": "Ken, 2026-12-22: the 2020 videos including BFTOD",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "start_year": 2020,
+    "end_year": null,
+    "kind": "content-series",
+    "themes": [
+      "black-history",
+      "education"
+    ],
+    "served": [],
+    "ownership": "unknown",
+    "status": "unknown",
+    "role": null,
+    "technology": [],
+    "notes": [
+      "2020 is the year Ken gave for the videos; confirm it is also when BFTOD started"
+    ]
+  }
+]

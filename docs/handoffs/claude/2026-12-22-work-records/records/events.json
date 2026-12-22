@@ -1,0 +1,735 @@
+[
+  {
+    "id": "unapologetic",
+    "type": "event",
+    "title": "Unapologetically Black Technology",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "As you can see below, you could spend hours here covering my 33 years of delivering technology solutions for communities of color, but if you just have a few minutes, check out this 3½ minute video I call 'Unapologetically Black Technology' that covers the highlights of my pioneering and innovative work since the early 1990s.",
+    "evidence": [
+      "3aw2cTFvy20"
+    ],
+    "source": "highlights.json 1963/unapologetic",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1963,
+    "event_type": "other"
+  },
+  {
+    "id": "aacf",
+    "type": "event",
+    "title": "Afro-Am Culture Forum",
+    "other_names": [],
+    "subtitle": "CompuServe Afro-Am Culture Forum: Software Section",
+    "source_text": "I moderated the Software section of American Visions Magazine's Afro-American Culture Forum on CompuServe in the early 90s.",
+    "evidence": [
+      "images/highlights/aacf.jpg"
+    ],
+    "source": "highlights.json 1994/aacf",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1994,
+    "event_type": "other"
+  },
+  {
+    "id": "schomburg",
+    "type": "event",
+    "title": "Africana Libraries in the Information Age",
+    "other_names": [],
+    "subtitle": "Schomburg Center Presentation",
+    "source_text": "\"In January 1995, I demonstrated the completed 'African Americans in Boston' CD-ROM product to an audience of librarians at the Schomburg Center or Research in Black Culture. At this same event, Professor Henry Louis Gates presented a concept video of a black encyclopedia, that he ultimately partnered with Microsoft with to become 'Encarta Africana' and Africana.com, which existed in the late 90s to mid 00s. Despite not having the resources of Harvard or Microsoft, I have ensured that the '350 Years' content is available to the world up to this very day, on Blackfacts.com.",
+    "evidence": [
+      "images/highlights/schomburg0.jpg",
+      "images/highlights/schomburg1.jpg",
+      "images/highlights/schomburg2.jpg"
+    ],
+    "source": "highlights.json 1995/schomburg",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1995,
+    "event_type": "talk"
+  },
+  {
+    "id": "trotter",
+    "type": "event",
+    "title": "William Monroe Trotter Institute",
+    "other_names": [],
+    "subtitle": "Urban Think Tank in UMass Boston",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/trotter.jpg"
+    ],
+    "source": "highlights.json 1995/trotter",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1995,
+    "event_type": "unplaced"
+  },
+  {
+    "id": "nsbe",
+    "type": "event",
+    "title": "NSBE National Conference Presentation",
+    "other_names": [],
+    "subtitle": "VB For Fun And Profit",
+    "source_text": "Presentation I gave at the 1997 National Society of Black Engineers National Conference on using the Visual Basic programming language to build commercial or hobby application. Gave away copies of VB valued at several hundred dollars that I got from Microsoft.",
+    "evidence": [
+      "images/highlights/VB-For-Fun-And-Profit.ppt"
+    ],
+    "source": "highlights.json 1997/nsbe",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1997,
+    "event_type": "talk"
+  },
+  {
+    "id": "bvs",
+    "type": "event",
+    "title": "Boston Vegetarian Society",
+    "other_names": [],
+    "subtitle": "Bringing Healthy Eating to the 'Hood",
+    "source_text": "While having been a vegetarian since the early 1990s, it has always been a personal choice rather than a major part of my identity or politics. Nevertheless, as I had the fastest connection in the area and plenty of machines to spare, I hosted the Boston Vegetarian Society's web site for a while, and when they were looking for a new location for their annual Veggie Food Fest, recommended the Reggie Lewis Track Center in Roxbury, where the annual event has remained for over two decades.",
+    "evidence": [
+      "images/highlights/bvs.jpg"
+    ],
+    "source": "highlights.json 1997/bvs",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1997,
+    "event_type": "unplaced"
+  },
+  {
+    "id": "cityline",
+    "type": "event",
+    "title": "CityLine - Intro to Computers",
+    "other_names": [],
+    "subtitle": "First Boston TV Technology Presentation by Black People",
+    "source_text": "In these early years of personal computer usage growing in the home, I did this 'introduction to Computers' segment on Boston's CityLine program, which was the first time in Boston television history where black people discussed and informed the public about computers.",
+    "evidence": [
+      "GY05SsnL71I",
+      "images/highlights/intro.jpg"
+    ],
+    "source": "highlights.json 1997/cityline",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1997,
+    "event_type": "press"
+  },
+  {
+    "id": "mvp",
+    "type": "event",
+    "title": "Microsoft MVP Award",
+    "other_names": [],
+    "subtitle": "Probably the First Black Microsoft Most Valued Professional",
+    "source_text": "Awarded for helping the MS tech community with FrontPage, for which Microsoft purchased Vermeer Technologies for $160MM. I had been using FrontPage for 2 years, for the Inner City Access Project and showed hundreds of folks how to use it to create cutting edge web pages.",
+    "evidence": [
+      "images/highlights/mvp.jpg"
+    ],
+    "source": "highlights.json 1997/mvp",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1997,
+    "event_type": "award"
+  },
+  {
+    "id": "mit",
+    "type": "event",
+    "title": "MIT Community Fellows Program",
+    "other_names": [],
+    "subtitle": "Did Research on Online Communities",
+    "source_text": "And applied that learning to establishing Roxbury.com.",
+    "evidence": [
+      "images/highlights/fellows.jpg"
+    ],
+    "source": "highlights.json 1997/mit",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1997,
+    "event_type": "award"
+  },
+  {
+    "id": "taunton",
+    "type": "event",
+    "title": "Taunton Daily Gazette",
+    "other_names": [],
+    "subtitle": "Article from suburban newspaper",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/taunton-daily-gazette0.jpg",
+      "images/highlights/taunton-daily-gazette1.jpg"
+    ],
+    "source": "highlights.json 1997/taunton",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1997,
+    "event_type": "press"
+  },
+  {
+    "id": "uhs",
+    "type": "event",
+    "title": "Urban Hang Suite",
+    "other_names": [],
+    "subtitle": "Urban Online Networking",
+    "source_text": "Social Network Site for Urban Professionals in the DC Area",
+    "evidence": [
+      "images/highlights/uhs.jpg"
+    ],
+    "source": "highlights.json 1997/uhs",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1997,
+    "event_type": "unplaced"
+  },
+  {
+    "id": "bwboston",
+    "type": "event",
+    "title": "Black and White Business Profile Award",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/bwboston-bpa.jpg",
+      "images/highlights/bwboston.jpg"
+    ],
+    "source": "highlights.json 1998/bwboston",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1998,
+    "event_type": "award"
+  },
+  {
+    "id": "commonwealth",
+    "type": "event",
+    "title": "Commonwealth Magazine",
+    "other_names": [],
+    "subtitle": "The Technology Evangelist",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/commonwealth0.jpg",
+      "images/highlights/commonwealth1.jpg"
+    ],
+    "source": "highlights.json 1998/commonwealth",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1998,
+    "event_type": "press"
+  },
+  {
+    "id": "qln",
+    "type": "event",
+    "title": "Quality of Life Network",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "The Quality of Life Network was the brainchild of my friends York Eggleston and Jeff Einstein, and provided online discussions and live chats connecting Internet users passionate about World Peace, Human Rights, the Environment, Child Issues, Heath Care, Nutrition, Spirituality, Animal Rights and Racial, Ethnic and Social Harmony.",
+    "evidence": [
+      "images/highlights/qln.png",
+      "images/highlights/qln-screen.png"
+    ],
+    "source": "highlights.json 1998/qln",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1998,
+    "event_type": "unplaced"
+  },
+  {
+    "id": "umass",
+    "type": "event",
+    "title": "Minority Business of the Year",
+    "other_names": [],
+    "subtitle": "From UMass Boston Small Business",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/mbofyear.jpg"
+    ],
+    "source": "highlights.json 1998/umass",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1998,
+    "event_type": "award"
+  },
+  {
+    "id": "webtv",
+    "type": "event",
+    "title": "Inner-City Software promotes WebTV as an affordable way for inner-city residents to get online",
+    "other_names": [],
+    "subtitle": "WebTV was a $100 Set-Top Box for those who could not afford a Computer. This box put folks online with just a phone line and TV set. NO COMPUTER NEEDED, ! CLICK HERE to see our 1997 presentation that was archived by the good people at the Wayback Machine!",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/webtv.jpg",
+      "images/highlights/webtv-headline.png"
+    ],
+    "source": "highlights.json 1998/webtv",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1998,
+    "event_type": "campaign"
+  },
+  {
+    "id": "bvp",
+    "type": "event",
+    "title": "Bessemer Venture Partners",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/bvp.jpg"
+    ],
+    "source": "highlights.json 1999/bvp",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1999,
+    "event_type": "unplaced"
+  },
+  {
+    "id": "broward",
+    "type": "event",
+    "title": "Broward Alliance",
+    "other_names": [],
+    "subtitle": "Teaching Professionals in Broward County Florida How to Use Computers to Grow Their Businesses",
+    "source_text": "I traveled as far as Broward County, Florida to address a business alliance on using technology to enhance their small businesses,",
+    "evidence": [
+      "images/highlights/broward.jpg"
+    ],
+    "source": "highlights.json 1999/broward",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1999,
+    "event_type": "talk"
+  },
+  {
+    "id": "salem",
+    "type": "event",
+    "title": "Doctor of Humane Letters, Salem State College",
+    "other_names": [],
+    "subtitle": "For Establishing Pioneering Online Services that Introduced Boston's Communities of Color to Computers and the Internet",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/salem-state.jpg",
+      "images/highlights/salem-state2.jpg",
+      "images/highlights/salem-state-luncheon.jpg",
+      "images/highlights/salem-state-plaque.jpg",
+      "images/highlights/duty-opportunity.pdf"
+    ],
+    "source": "highlights.json 1999/salem",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 1999,
+    "event_type": "award"
+  },
+  {
+    "id": "youthachievers",
+    "type": "event",
+    "title": "Youth Achievers",
+    "other_names": [],
+    "subtitle": "Responsible Corporate Citizen Award",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/youthachieversaward.jpg"
+    ],
+    "source": "highlights.json 2000/youthachievers",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2000,
+    "event_type": "award"
+  },
+  {
+    "id": "freedom",
+    "type": "event",
+    "title": "Champion of Freedom",
+    "other_names": [],
+    "subtitle": "Annual Award from the Freedom House",
+    "source_text": null,
+    "evidence": [
+      "images/highlights/champion.jpg"
+    ],
+    "source": "highlights.json 2001/freedom",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2001,
+    "event_type": "award"
+  },
+  {
+    "id": "mobe",
+    "type": "event",
+    "title": "MOBE Award",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": null,
+    "evidence": [
+      "images/highlights/mobe.jpg"
+    ],
+    "source": "highlights.json 2002/mobe",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2002,
+    "event_type": "award"
+  },
+  {
+    "id": "blackfacts-reboot-2017",
+    "type": "event",
+    "title": "Blackfacts.com Reboot",
+    "other_names": [],
+    "subtitle": "The World's #1 Black History Site, Conceived, Created, Coded and Powered by Black Expertise",
+    "source_text": "After two decades of Blackfacts running as a community information site, in collaboration with my longtime friend and business associate Dale Dowdie , we decided to evolve Blackfacts into a sustainable business that would grow into becoming The Black Wikipedia. So we gave it a face lift, found images for most of the Black Facts, linked the Black Facts with 2 Artifical Intelligence systems, and started building features like membership, commerce, special-interest virtual sites and educational applications to establish Blackfacts as not only the longest running and one of the Internet's most popular Black History sites, but a site that is uniquely qualified as being built on world-class technology built By Us, For Us, and 100% Owned By Us.",
+    "evidence": [
+      "images/highlights/bfo0.jpg",
+      "images/highlights/bfo.jpg",
+      "images/highlights/bfod.jpg",
+      "images/highlights/fotd-widget.png"
+    ],
+    "source": "highlights.json 2017/blackfacts",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2017,
+    "event_type": "release"
+  },
+  {
+    "id": "blacksoftware",
+    "type": "event",
+    "title": "Black Software",
+    "other_names": [],
+    "subtitle": "The Internet & Racial Justice, from the AfroNet to Black Lives Matter",
+    "source_text": "Described as one of the 'Vanguard' of Black Technologists who helped lay the foundation for today's ubiquitous use of the Internet in today's black activism.",
+    "evidence": [
+      "images/highlights/black-software-book.png"
+    ],
+    "source": "highlights.json 2019/blacksoftware",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2019,
+    "event_type": "press"
+  },
+  {
+    "id": "wpfw",
+    "type": "event",
+    "title": "Blackfacts.com - Creating The Future of Black History",
+    "other_names": [],
+    "subtitle": "WPFW 89.3 FM - Hosted by Jamila Bey",
+    "source_text": "Jamila Bey interviews Blackfacts.com Founder Ken Granderson as he describes how Blackfacts is 'Creating the Future of Black History'",
+    "evidence": [
+      "fg9Yt0jMK6U"
+    ],
+    "source": "highlights.json 2020/wpfw",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2020,
+    "event_type": "press"
+  },
+  {
+    "id": "juneteenth",
+    "type": "event",
+    "title": "Juneteenth 2020 Presentation for Blacks At Microsoft",
+    "other_names": [],
+    "subtitle": "Blackfacts and The Wakanda Technology Platform - Technology By Us For Us About Us",
+    "source_text": "25 Years of Black Technology Creation from the Internet Pioneers behind Blackfacts.com, the Internet's First and Largest Black History Encyclopedia and Global Black News Source.",
+    "evidence": [
+      "IVyhelsKC34"
+    ],
+    "source": "highlights.json 2020/juneteenth",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2020,
+    "event_type": "talk"
+  },
+  {
+    "id": "jsonpath",
+    "type": "event",
+    "title": "Using JsonPath to Map Data From Any API",
+    "other_names": [],
+    "subtitle": "Presentation for the Black Code Collective",
+    "source_text": "In this 16-minute presentation for the Black Code Collective, Blackfacts' Co-Founder / CTO Ken Granderson shows how to map data from third-party Json APIs to the data schemas required for your application.",
+    "evidence": [
+      "MUv_ARaRg-k"
+    ],
+    "source": "highlights.json 2020/jsonpath",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2020,
+    "event_type": "talk"
+  },
+  {
+    "id": "bit",
+    "type": "event",
+    "title": "Blacks In Technology - BITTechTalk Episode #125",
+    "other_names": [],
+    "subtitle": "Blackfacts.com – Telling and Protecting The Stories Of Our Culture For The Future",
+    "source_text": "We know, we know, this podcast is almost 2 hours. Don't worry it's well worth the listen, so sit back, grab a cup your favorite beverage and be ready to be inspired! On this episode of the Blacks In Technology BIT Tech Talk podcast, Greg sits down with Ken Granderson and Dale Dowdie of Blackfacts, the Internet’s first Black History Encyclopedia, serving hundreds of millions of Black History facts to its global audience. BlackFacts.com endeavors to become the premiere online repository of black culture both nationally and internationally. Dale and Ken are two brilliant tech pioneers who have been in the tech entrepreneurship game since it started. CLICK HERE TO LISTEN",
+    "evidence": [
+      "images/highlights/bit-techtalk.jpg"
+    ],
+    "source": "highlights.json 2020/bit",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2020,
+    "event_type": "press"
+  },
+  {
+    "id": "slice-of-mit",
+    "type": "event",
+    "title": "Slice of MIT",
+    "other_names": [],
+    "subtitle": "MIT Alumni Association Article",
+    "source_text": "Interview for the MIT Alumni Association, available at https://alum.mit.edu/slice/building-online-home-black-history . Was on the Home Page of the site for 2 days!",
+    "evidence": [
+      "images/highlights/slice-homepage.jpg",
+      "images/highlights/slice-article.jpg"
+    ],
+    "source": "highlights.json 2021/slice-of-mit",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "press"
+  },
+  {
+    "id": "twik",
+    "type": "event",
+    "title": "That's When I Knew Podcast",
+    "other_names": [],
+    "subtitle": "Podcast Interview",
+    "source_text": "Founder & CTO of Blackfacts.com, Ken Granderson, joins us on That’s When I Knew for a casual chat around: Growing up in the Bed-Stuy neighborhood of Brooklyn New York in the 70s/80s and not seeing many white-collar jobs. Getting into MIT and discovering a passion for computer science/technology at an early age. The inspiration behind starting Blackfacts, the first online encyclopedia for black history, and how they are building the technological infrastructure to capture information about black people wherever it's coming from and deliver it back in an organized and effective way. Advice to younger black professionals: 'controlling the narrative', 'chasing your passion not money', 'doing work to push the culture forward' and several other gems from Ken's 25 year+ career journey. https://www.twikpodcast.com/podcast/episode/4d287f44/203-controlling-the-narrative-with-ken-granderson",
+    "evidence": [
+      "images/highlights/twik.jpg"
+    ],
+    "source": "highlights.json 2021/twik",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "press"
+  },
+  {
+    "id": "twentyfiveyears",
+    "type": "event",
+    "title": "25 Years of Teching While Black",
+    "other_names": [],
+    "subtitle": "Presentation for The Future Is Now Conference",
+    "source_text": "Blackfacts Founders Ken Granderson and Dale Dowdie discuss their unique history of 25 Years of being Unapologetically Black Technology Professionals and Entrepreneurs who have: Created boxed software products Written code for NASA Sold software online since the early 90s Created Educational Software on Black History since 1995 Put Black Communities online in the mid-90s Put Black Newspapers online since 2001 Built Technology Products for Fortune 100 Companies Put the Government of a Caribbean Nation online in 2013 Hired dozens and Launched the Careers of Several Independent Black Technologists Created the World's First and Largest Black History Encyclopedia in 1997 Created a Content Management and Syndication Platform that is 100% Black Conceived, Created, Coded and Owned And more...",
+    "evidence": [
+      "hKqgzSuS6xQ"
+    ],
+    "source": "highlights.json 2021/twentyfiveyears",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "talk"
+  },
+  {
+    "id": "leveragingsocialmedia",
+    "type": "event",
+    "title": "Leveraging Social Media's 4 Billion Users",
+    "other_names": [],
+    "subtitle": "NNPA / Zenger News 2021 Conference",
+    "source_text": "In this half-hour session at the National Newspaper Publishers Association / Zenger News 2021 Conference in February, BlackFacts.com CEO Dale Dowdie and CTO Ken Granderson share tips on how they organically grew and maintain a Social Media following of 200,000 for BlackFacts without external investors or staff – just some software tools and a part-time consultant. We also describe how we are rebooting the Ethnic News Syndicate Platform we built that put Boston’s Bay State Banner online in 2001 to help grassroots and professional journalists, modern-day griots and other Truth-Tellers self-publish and syndicate their content across the globe for free or even at a profit.",
+    "evidence": [
+      "aGQSuBu1Aq8"
+    ],
+    "source": "highlights.json 2021/leveragingsocialmedia",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "talk"
+  },
+  {
+    "id": "microsoftdiversity",
+    "type": "event",
+    "title": "26 Years of Diversity Technology Solutions",
+    "other_names": [],
+    "subtitle": "(Built on the Microsoft Stack)",
+    "source_text": "This presentation done for a Microsoft engineering team showcases Diversity Technology Solutions we have created since 1995, built using tools and servers from Microsoft. It also provides information on some behind-the-scenes things that Microsoft did to support and enable our Diversity Technology efforts, decades before it was trendy for companies to be viewed as 'Socially Conscious.'",
+    "evidence": [
+      "https://docs.blackfacts.com/kengranderson/26-Years-Of-Diversity-Tech-Solutions.pdf",
+      "https://docs.blackfacts.com/kengranderson/26-Years-Of-Diversity-Tech-Solutions.ppsx"
+    ],
+    "source": "highlights.json 2021/microsoftdiversity",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "talk"
+  },
+  {
+    "id": "innovationshowcase",
+    "type": "event",
+    "title": "Innovation Showcase TV (Newton, MA USA)",
+    "other_names": [],
+    "subtitle": "Innovation Showcase features and highlights a range of groundbreaking efforts throughout the state. The main purpose of this ongoing series is to inform viewers about exciting innovations and creative individuals across the fields of business, science, technology, education, and the arts.",
+    "source_text": "In this half-hour interview, we show some of the pioneering work we did at the dawn of the Internet Age putting Communities of Color online since 1996, why we created BlackFacts, the world's First Online Black History Encyclopedia, and how we have evolved it into an advanced content aggregation, classification and syndication system that stands alone in the space of Technology created By Us, For Us, About Us, and Owned By Us. We also share our vision of using our technology platform to power Black schools, organizations and businesses across the Diaspora. Hosted by Jay Sugarman of https://newtv.org 'Jay talks with Ken Granderson and Dale Dowdie. Ken and Dale are the founders of BlackFacts.com, an extensive platform for information about Black history and culture. Ken serves as the Chief Technology Officer and Dale is the CEO. During the program, we’ll be learning why and how BlackFacts.com came about and how it’s grown, developed, and operates today. We’ll go on a behind-the-scenes tour, and, in the process, come to better understand and appreciate the breadth and depth of the site’s resources and information.'",
+    "evidence": [
+      "E8DcDalW65Q"
+    ],
+    "source": "highlights.json 2021/innovationshowcase",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "press"
+  },
+  {
+    "id": "crowdfunding",
+    "type": "event",
+    "title": "BlackFacts First Crowdfunding Campaign",
+    "other_names": [],
+    "subtitle": "Thanks to FundBlackFounders and the JLH Social Impact Fund",
+    "source_text": "BlackFacts engaged in its first external fundraising initiative with FundBlackFounders and the Jrue and Lauren Holiday Social Impact Fund at https://fundblackfounders.com/blackfacts",
+    "evidence": [
+      "WgQFn5l8AyE"
+    ],
+    "source": "highlights.json 2021/crowdfunding",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "campaign"
+  },
+  {
+    "id": "ethics",
+    "type": "event",
+    "title": "Ethics in AI - Just Because We CAN, Does It Mean We SHOULD?",
+    "other_names": [],
+    "subtitle": "A Panel Discussion on AI Ethics, Conducted During of Silicon Harlem's Annual Conference'",
+    "source_text": "Two years before the arrival of Generative AI for the masses, I conducted this panel of AI, Ethics and Technology experts on concerns and challenges and opportunities from the emergence of AI. Panelists were Reneé Cummings, AI expert and data scientist out of the University of Virginia who focuses on the impact of AI for underserved communities, Humanist Chaplain, President of Harvard Chaplains and New York Times bestselling author Greg Epstein, and David Ryan Polgar, founder and executive director of All Tech is Human an international organization of thousands of individuals committed to using technology for good.",
+    "evidence": [
+      "dLpPIiCFhe4"
+    ],
+    "source": "highlights.json 2021/ethics",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2021,
+    "event_type": "talk"
+  },
+  {
+    "id": "futuready",
+    "type": "event",
+    "title": "BlackFacts at the Schomburg Center: Teaching Black and Diverse Community Histories Using Technology",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "This is the presentation I delivered at the Schomburg Center for Research in Black Culture on October 21, 2022 for Silicon Harlem's Future:ady Conference. It shows how the two Black Technologists behind BlackFacts have been delivering Black History content to the Internet continuously for 25 years, and how we are ensuring that Black History will always be available to anyone with an Internet connection and a screen, regardless of US politics, the budgets of organizations or the whims of investors.",
+    "evidence": [
+      "ukTPrkUyBoA"
+    ],
+    "source": "highlights.json 2022/futuready",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2022,
+    "event_type": "talk"
+  },
+  {
+    "id": "linknyc-2023",
+    "type": "event",
+    "title": "2023 - BlackFacts puts Black History on the streets of New York City!",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "In partnership with LinkNYC, BlackFacts is putting Black History on LinkNYC's 2,000 Wi-Fi kiosks across NYC with our Black Facts Of The Day™.",
+    "evidence": [
+      "zpeAO6qspTk",
+      "z2igiBe043w",
+      "uGhiI2OvzSg",
+      "iY6oiXmKQ74",
+      "sAdIRkbyASg",
+      "VB0gU0zNEIA",
+      "873cXdjZPJE",
+      "h8A2_X8Pweo",
+      "21gbmJXAh7Q",
+      "a8tXi7YIxF4",
+      "6h2XnSWjfTc",
+      "aUHP63jcmF8",
+      "uyCdDlmN3To",
+      "itYr74aL63Y",
+      "f6xw0P4bfWI"
+    ],
+    "source": "highlights.json 2023/linknyc-2023",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2023,
+    "event_type": "campaign"
+  },
+  {
+    "id": "diversitychat",
+    "type": "event",
+    "title": "Ken Granderson on Diversity Chat with Dr. Rochelle Newton",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "In this interview, I discuss my background and the motivations behind BlackFacts.com.",
+    "evidence": [
+      "-NV07ZtOXas"
+    ],
+    "source": "highlights.json 2023/diversitychat",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2023,
+    "event_type": "press"
+  },
+  {
+    "id": "linknyc-juneteenth",
+    "type": "event",
+    "title": "BlackFacts puts Black History BACK on NYC streets for Juneteenth!",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Our second 2023 project with LinkNYC put Juneteenth Black Facts on LinkNYC from June st - June 19th™.",
+    "evidence": [
+      "S1QxwZD-mtg",
+      "YSfIz6joPTA",
+      "-uOcklN63zU"
+    ],
+    "source": "highlights.json 2023/linknyc-juneteenth",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2023,
+    "event_type": "campaign"
+  },
+  {
+    "id": "linknyc-2024",
+    "type": "event",
+    "title": "BlackFacts puts Black History BACK on NYC streets AGAIN for Black History Month 2024!",
+    "other_names": [],
+    "subtitle": null,
+    "source_text": "Our third project with LinkNYC put Black Facts on LinkNYC again for Black History Month 2024 with the Defenders of Equity Series!",
+    "evidence": [
+      "MC-1HjB3Y-A",
+      "liE52_VimVU",
+      "dTZWeUjwTSc",
+      "bUApeOBxAWg"
+    ],
+    "source": "highlights.json 2024/linknyc-2024",
+    "verified": false,
+    "publish": "draft",
+    "visibility": "public",
+    "year": 2024,
+    "event_type": "campaign"
+  }
+]
