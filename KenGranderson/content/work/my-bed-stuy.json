@@ -1,0 +1,28 @@
+{
+  "slug": "my-bed-stuy",
+  "title": "My Bed-Stuy",
+  "publish": "published",
+  "status": "live",
+  "flagship": true,
+  "years": {
+    "start": 2026,
+    "end": null
+  },
+  "place": "Assembly District 56, Brooklyn",
+  "served": "Bed-Stuy and Crown Heights",
+  "url": "https://mybedstuybk.org",
+  "summary": "Organizations, events, local news and answers for Assembly District 56 in Brooklyn. My Bed-Stuy is the launch of the Sankore Community Information System.",
+  "cardSummary": "Now it’s home. The whole neighborhood on one map.",
+  "image": "images/cover/mbs-map.jpg",
+  "imageAlt": "My Bed-Stuy community atlas: a map of organizations and resources in New York Assembly District 56",
+  "imageFit": "contain",
+  "lineage": {
+    "from": "roxbury"
+  },
+  "receipt": {
+    "line": "Now it’s home. The whole neighborhood on one map.",
+    "text": "Organizations, events, local news and answers for Assembly District 56 in Brooklyn. My Bed-Stuy is the launch of the Sankore Community Information System.",
+    "caption": "The My Bed-Stuy community atlas at mybedstuybk.org, December 2026."
+  },
+  "highlights": []
+}

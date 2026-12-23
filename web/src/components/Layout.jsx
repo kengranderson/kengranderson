@@ -30,7 +30,7 @@ export function Header({ nav, name, current }) {
     <header className="site-header">
       <div className="wrap site-header__row">
         <a href={href('') || './'} className="brand">
-          <img src={href('images/brand/ken-logo-pixel.jpg')} alt="" width="52" height="52" className="brand__logo" />
+          <img src={href('images/cover/face.png')} alt="" width="38" height="52" className="brand__logo" />
           <span className="brand__name">{name}</span>
         </a>
         <button type="button" className="menu-btn" aria-expanded={open} aria-controls="site-nav" aria-label={open ? 'Close menu' : 'Open menu'} onClick={() => setOpen(!open)}>

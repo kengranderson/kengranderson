@@ -1,0 +1,96 @@
+{
+  "slug": "roxbury",
+  "title": "Roxbury.com 2.0",
+  "publish": "published",
+  "status": "archived",
+  "years": {
+    "start": 2002,
+    "end": null
+  },
+  "summary": "Neighborhood news, an events calendar, a free business directory and online discussions, all in one place.",
+  "cardSummary": "Business listings and event invites, years before Yelp and Eventbrite.",
+  "image": "images/cover/rox-excel-full.jpg",
+  "imageAlt": "Roxbury.com events page, 2003: Introduction to Microsoft Excel, a free evening class at the Cruz Computer Learning Center, with an events calendar",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "Business listings and event invites, years before Yelp and Eventbrite.",
+    "text": "Neighborhood news, an events calendar, a free business directory and online discussions, all in one place.",
+    "caption": "A free Excel class on the events calendar, 2003.",
+    "narrow": false,
+    "since": false
+  },
+  "highlights": [
+    "2002/roxbury"
+  ],
+  "lineage": {
+    "from": "inner-city-access",
+    "to": "my-bed-stuy"
+  },
+  "place": "Roxbury, Boston",
+  "role": "Founder and president, Inner-City Software, which developed the site",
+  "served": "Roxbury residents and local businesses",
+  "quote": {
+    "text": "“Built, managed and maintained by the people right here.”",
+    "cite": "Me, at the launch, as quoted in the Boston Herald."
+  },
+  "facts": [
+    {
+      "label": "Where",
+      "value": "Roxbury, Boston"
+    },
+    {
+      "label": "Launched",
+      "value": "February 2002"
+    },
+    {
+      "label": "My role",
+      "value": "Founder and president, Inner-City Software, which developed the site"
+    },
+    {
+      "label": "With",
+      "value": "FleetBoston Financial (underwriter); Bay State Banner (news)"
+    }
+  ],
+  "sections": [
+    {
+      "title": "The need",
+      "text": "Where do you find out what’s happening on your own block? Who is hiring, which class is open tonight, where the good soul food is?"
+    },
+    {
+      "title": "What we built",
+      "text": "A neighborhood portal with local news, an events calendar, a business directory and online discussions. Local businesses could get a free listing. People could email an event to a friend."
+    },
+    {
+      "title": "What changed",
+      "text": "Residents and small businesses could find and post neighborhood information in one place. On February 13, 2002, the Boston City Council congratulated me and FleetBoston Financial for giving Roxbury broader access to technology."
+    }
+  ],
+  "exhibits": [
+    {
+      "src": "images/cover/rox-lead.jpg",
+      "alt": "Roxbury.com front page with neighborhoods, local news and featured events, November 2001",
+      "caption": "Front page: neighborhoods, lead story, featured events. November 3, 2001, shortly before launch. News courtesy of the Bay State Banner."
+    },
+    {
+      "src": "images/cover/rox-events.jpg",
+      "alt": "Roxbury.com events page, February 2002: Learn to Create a Web Page, a free workshop at the Cruz Computer Learning Center",
+      "caption": "A free web-page workshop listed for February 13, 2002. Contact details masked."
+    },
+    {
+      "src": "images/cover/proc.jpg",
+      "alt": "Boston City Council resolution honoring InnerCity Software’s Roxbury.com, dated February 13, 2002",
+      "caption": "Boston City Council resolution offered by Councillors Charles C. Yancey and Chuck Turner, February 13, 2002."
+    },
+    {
+      "src": "images/cover/herald.jpg",
+      "alt": "Boston Herald story headlined Roxbury realizes a virtual dream",
+      "caption": "“Roxbury realizes a virtual dream.” Boston Herald, 2002. Story by Stephanie Schorow, photo by Patrick Whittemore."
+    },
+    {
+      "src": "images/cover/rox-slide.jpg",
+      "alt": "Launch slide: Roxbury.com, Keeping the Residents of Roxbury Connected",
+      "caption": "Launch slide, 2002."
+    }
+  ],
+  "question": "If we could put Roxbury online in 2002, what could your neighborhood have built with the technology available to you then? What could you build today?"
+}

@@ -1,0 +1,23 @@
+{
+  "slug": "saint-lucia",
+  "title": "Government of Saint Lucia",
+  "publish": "published",
+  "status": null,
+  "years": {
+    "start": 2014,
+    "end": null
+  },
+  "summary": "Citizens could read official announcements and national news, and get government forms, online.",
+  "cardSummary": "No more 90-minute bus rides for a government notice.",
+  "image": "images/cover/stlucia.jpg",
+  "imageAlt": "Government of Saint Lucia home page with news, e-services and links for citizens, captured July 2016",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "No more 90-minute bus rides for a government notice.",
+    "text": "Citizens could read official announcements and national news, and get government forms, online.",
+    "caption": "Home page as captured in July 2016. I am the site’s architect and developer.",
+    "narrow": false,
+    "since": false
+  },
+  "highlights": []
+}

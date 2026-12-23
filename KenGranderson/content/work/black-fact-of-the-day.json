@@ -1,0 +1,25 @@
+{
+  "slug": "black-fact-of-the-day",
+  "title": "Black Fact Of The Day™",
+  "publish": "published",
+  "status": "maintained",
+  "years": {
+    "start": 2020,
+    "end": null
+  },
+  "summary": "The Black Fact Of The Day™ and our video series tell what happened in Black history on each date. In 2023, LinkNYC put our facts on New York City’s streets.",
+  "cardSummary": "A Black history video for every day of the year.",
+  "image": "images/cover/bftod.jpg",
+  "imageAlt": "The Black Fact Of The Day page on BlackFacts.com: a video player above a grid with a video for each day of January",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "A Black history video for every day of the year.",
+    "text": "The Black Fact Of The Day™ and our video series tell what happened in Black history on each date. In 2023, LinkNYC put our facts on New York City’s streets.",
+    "caption": "The Black Fact Of The Day™ page on BlackFacts.com, with a video for each date.",
+    "narrow": false,
+    "since": false
+  },
+  "highlights": [
+    "2023/linknyc-2023"
+  ]
+}

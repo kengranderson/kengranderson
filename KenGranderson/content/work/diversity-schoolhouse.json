@@ -1,0 +1,25 @@
+{
+  "slug": "diversity-schoolhouse",
+  "title": "Diversity Schoolhouse",
+  "publish": "published",
+  "status": "live",
+  "years": {
+    "start": 2023,
+    "end": null
+  },
+  "summary": "A teacher portal with videos, lesson plans, quizzes and talking points, used in 100 schools across 14 states.",
+  "cardSummary": "Black history, ready to teach every day.",
+  "image": "images/cover/dsh.png",
+  "imageAlt": "Diversity Schoolhouse teacher portal shown on a laptop and a phone",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "Black history, ready to teach every day.",
+    "text": "A teacher portal with videos, lesson plans, quizzes and talking points, used in 100 schools across 14 states.",
+    "caption": "Version 3.0 shown.",
+    "narrow": false,
+    "since": true
+  },
+  "highlights": [
+    "2023/diversityschoolhouse"
+  ]
+}

@@ -6,41 +6,22 @@
     "Independent technologist"
   ],
   "hero": {
-    "lead": "I build technology by, for and about",
-    "accent": "Black communities.",
-    "intro": "Since 1992. Technologies that WE created, control and OWN. Don't take my word for it. The evidence is below."
+    "creator": "Creator and originator of the philosophy of",
+    "signage": "images/cover/ubt.jpg",
+    "signageAlt": "Unapologetically Black Technology",
+    "mission": "I’m on a mission from my ancestors to put the power of self-determination in the hands of Black communities through technology that we created, control, and own.",
+    "outcome": "I’m in this for the outcome, not the income.",
+    "button": "Here are my receipts",
+    "attitude": "Others talk. I deliver.",
+    "photo": "images/cover/schomburg-hero.jpg",
+    "photoAlt": "Ken Granderson speaking at the lectern of the Schomburg Center for Research in Black Culture",
+    "caption": "Back on stage at the Schomburg Center, where I first showed my Boston Black history CD-ROM in January 1995."
   },
-  "doors": [
-    {
-      "page": "story",
-      "label": "My Story",
-      "title": "Bed-Stuy → MIT → Roxbury → Home",
-      "text": "The DJ, the engineer, the 'hood. My life and my technology are the same story.",
-      "cta": "Read the story"
-    },
-    {
-      "page": "work",
-      "label": "My Work",
-      "title": "30+ years. Receipts attached.",
-      "accentWord": "Receipts",
-      "text": "Current projects first. Every one with its dates, status and evidence.",
-      "cta": "See the work",
-      "dark": true
-    },
-    {
-      "page": "philosophy",
-      "label": "My Philosophy",
-      "title": "Duty and Opportunity",
-      "text": "Ownership. Self-determination. Techie-chagulia. Outcomes over income.",
-      "cta": "Read the essays"
-    }
-  ],
   "video": {
     "youtube": "3aw2cTFvy20",
-    "kicker": "Got 3½ minutes?",
     "title": "Unapologetically Black Technology",
-    "text": "You could spend hours in the archive. If you only have a few minutes, this video covers the highlights since the early 1990s.",
-    "duration": "3:30"
+    "poster": "images/cover/ubt-poster.jpg",
+    "caption": "Watch: Unapologetically Black Technology (3 minutes, 26 seconds)."
   },
   "connect": {
     "title": "Let's build something WE own.",
@@ -79,7 +60,7 @@
     {
       "label": "LinkedIn",
       "note": "Professional record",
-      "url": null
+      "url": "https://www.linkedin.com/in/kengranderson/"
     },
     {
       "label": "GitHub",
@@ -116,5 +97,46 @@
   "motto": [
     "Technology By Us, For Us, About Us and",
     "Owned By Us."
-  ]
+  ],
+  "receipts": {
+    "title": "Here are my receipts",
+    "note": "Nine of many · 1995 to today",
+    "questionAfter": "roxbury",
+    "question": "If we could put Roxbury online in 1996, what could your neighborhood have built with the technology available to you then? What could you build today?"
+  },
+  "routes": [
+    {
+      "page": "story",
+      "label": "My Story",
+      "text": "Bed-Stuy, MIT, Roxbury and home again."
+    },
+    {
+      "page": "work",
+      "label": "My Work",
+      "text": "Three decades, with dates and evidence."
+    },
+    {
+      "page": "timeline",
+      "label": "Timeline",
+      "text": "What happened, in order."
+    },
+    {
+      "page": "philosophy",
+      "label": "My Philosophy",
+      "text": "Empowerment through technology."
+    },
+    {
+      "page": "connect",
+      "label": "Connect",
+      "text": "Bring me a community problem."
+    }
+  ],
+  "closing": {
+    "title": "Bring me a community problem.",
+    "text": "Community leaders, educators, builders, funders and journalists: tell me what your people need to create, control or own.",
+    "button": "Start a conversation",
+    "line": "KenGranderson.com · Unapologetically Black Technology",
+    "image": "images/cover/ken.png",
+    "imageAlt": "Ken Granderson, smiling, in a Black Facts Matter T-shirt"
+  }
 }

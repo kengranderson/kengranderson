@@ -1,0 +1,25 @@
+{
+  "slug": "350-years-of-history",
+  "title": "350 Years of History",
+  "publish": "published",
+  "status": "archived",
+  "years": {
+    "start": 1995,
+    "end": null
+  },
+  "summary": "I turned Robert Hayden’s book, African-Americans in Boston: More Than 350 Years, into a searchable CD-ROM, so our children could see themselves in the new technology.",
+  "cardSummary": "350 years of Black Boston, on a disc a child could search.",
+  "image": "images/cover/350.jpg",
+  "imageAlt": "African-Americans in Boston: More than 350 Years, CD-ROM table of contents",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "350 years of Black Boston, on a disc a child could search.",
+    "text": "I turned Robert Hayden’s book, African-Americans in Boston: More Than 350 Years, into a searchable CD-ROM, so our children could see themselves in the new technology.",
+    "caption": "The CD-ROM’s table of contents.",
+    "narrow": false,
+    "since": false
+  },
+  "highlights": [
+    "1995/350years"
+  ]
+}

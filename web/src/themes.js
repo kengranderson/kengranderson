@@ -2,7 +2,8 @@
 // To add a theme: copy a block in site.css, give it a new id, add it here, then run
 // npm run check:contrast. Plain JS (no JSX): prerender.mjs reads this file too.
 export const THEMES = [
-  { id: 'block-party', label: 'Block Party', note: 'Warm cream, marigold and plum. The default.' },
+  { id: 'the-cover', label: 'The Cover', note: 'Cream, black and signage red. The default.' },
+  { id: 'block-party', label: 'Block Party', note: 'Warm cream, marigold and plum.' },
   { id: 'poster', label: 'Unapologetically Black', note: 'Red, white and black protest-poster signage.' },
   { id: 'pan-african', label: 'Pan-African', note: 'The red, black and green of the 1920 UNIA flag.' },
   { id: 'kente', label: 'Kente Gold', note: 'Gold, green and red woven bands, after Asante and Ewe kente.' },
@@ -11,10 +12,8 @@ export const THEMES = [
   { id: 'afrofuturist', label: 'Afrofuturist', note: 'Night sky violet with gold and cyan. Dark.' }
 ];
 
-export const DEFAULT_THEME = 'block-party';
-// Used on a visitor's first visit when their device asks for dark mode.
-export const DARK_THEME = 'afrofuturist';
+export const DEFAULT_THEME = 'the-cover';
 export const STORAGE_KEY = 'kg-theme';
 
 // Runs inline in <head> before the page paints, so a saved theme never flashes the default.
-export const themeBootScript = () => `(function(){var d=document.documentElement,t;try{t=localStorage.getItem(${JSON.stringify(STORAGE_KEY)})}catch(e){}if(${JSON.stringify(THEMES.map((t) => t.id))}.indexOf(t)<0)t=window.matchMedia&&matchMedia("(prefers-color-scheme: dark)").matches?${JSON.stringify(DARK_THEME)}:${JSON.stringify(DEFAULT_THEME)};d.setAttribute("data-theme",t);d.className+=" js"})()`;
+export const themeBootScript = () => `(function(){var d=document.documentElement,t;try{t=localStorage.getItem(${JSON.stringify(STORAGE_KEY)})}catch(e){}if(${JSON.stringify(THEMES.map((t) => t.id))}.indexOf(t)<0)t=${JSON.stringify(DEFAULT_THEME)};d.setAttribute("data-theme",t);d.className+=" js"})()`;

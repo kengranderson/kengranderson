@@ -1,0 +1,28 @@
+{
+  "slug": "inner-city-access",
+  "title": "Roxbury.com 1.0",
+  "publish": "published",
+  "status": "archived",
+  "years": {
+    "start": 1996,
+    "end": null
+  },
+  "summary": "Inner City Access gave Roxbury, Dorchester and Mattapan their own place online, with local businesses, organizations and events.",
+  "cardSummary": "We put Black Boston on the web.",
+  "image": "images/cover/ica4.png",
+  "imageAlt": "The Inner City Access home page in a browser window, with its graffiti-style logo, neighborhood navigation and welcome message",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "We put Black Boston on the web.",
+    "text": "Inner City Access gave Roxbury, Dorchester and Mattapan their own place online, with local businesses, organizations and events.",
+    "caption": "Inner City Access home page. The footer is dated 1997.",
+    "narrow": true,
+    "since": false
+  },
+  "highlights": [
+    "1996/ica"
+  ],
+  "lineage": {
+    "to": "roxbury"
+  }
+}

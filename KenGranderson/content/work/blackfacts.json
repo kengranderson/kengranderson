@@ -1,0 +1,26 @@
+{
+  "slug": "blackfacts",
+  "title": "BlackFacts.com",
+  "publish": "published",
+  "status": "live",
+  "years": {
+    "start": 1997,
+    "end": null
+  },
+  "summary": "Anyone can look up what happened in Black history by date, word or category. Created with Dale Dowdie.",
+  "cardSummary": "The internet’s first Black history database. Still running.",
+  "image": "images/cover/bfo.jpg",
+  "imageAlt": "Black Facts Online home page, October 17, 1997, with search by date, word and category",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "The internet’s first Black history database. Still running.",
+    "text": "Anyone can look up what happened in Black history by date, word or category. Created with Dale Dowdie.",
+    "caption": "Home page dated October 17, 1997. The site launched in February 1997.",
+    "narrow": false,
+    "since": false
+  },
+  "highlights": [
+    "1997/blackfacts97"
+  ],
+  "url": "https://blackfacts.com"
+}
