@@ -1,5 +1,5 @@
 import { Page } from '../components/Layout.jsx';
-import { Chip, DocLink, Draft, Exhibit, Link, Needs, useRelHtml, Verify, Video } from '../components/ui.jsx';
+import { Chip, Closing, DocLink, Draft, Exhibit, Link, Needs, useRelHtml, Verify, Video } from '../components/ui.jsx';
 
 // A project page is its work record plus the timeline entries it points to;
 // the entries supply the evidence (video, screenshots, clippings, documents).
@@ -21,11 +21,12 @@ export default function Project(props) {
           <nav aria-label="Breadcrumb" className="crumbs"><Link to="work/">Work</Link> / <span>{p.title}</span></nav>
           <div className="meta-row">
             <Chip status={p.status} /><Draft publish={p.publish} />
-            <span className="mono strong">{p.start ?? '[YEAR]'}{p.end ? `–${p.end}` : ''}</span>
+            <span className="mono strong">{p.start ?? ''}{p.end ? `–${p.end}` : ''}</span>
             {p.place && <span className="mono muted">{p.place}</span>}
           </div>
           <h1 className="display display--xl">{p.title}</h1>
           <p className="lede lede--xl">{p.summary}</p>
+          {p.quote && <blockquote className="cv-quote"><p>{p.quote.text}</p><cite className="mono muted">{p.quote.cite}</cite></blockquote>}
           {p.verify.map((v) => <p key={v}><Verify>{`Verify · ${v}`}</Verify></p>)}
         </div>
       </section>
@@ -43,6 +44,24 @@ export default function Project(props) {
               </div>
             )}
 
+            {p.sections.map((s) => (
+              <div key={s.title} className="stack-sm">
+                <h2 className="h2">{s.title}</h2>
+                <p className="body-lg">{s.text}</p>
+              </div>
+            ))}
+
+            {p.exhibits.length > 0 && (
+              <div className="stack">
+                <h2 className="h2">The evidence</h2>
+                <div className="gallery">
+                  {p.exhibits.map((x) => <Exhibit key={x.src} src={x.src} alt={x.alt} fit="contain" caption={<span>{x.caption}</span>} />)}
+                </div>
+              </div>
+            )}
+
+            {p.question && <div className="cv-consider"><p className="kicker red">Consider this</p><p className="cv-question">{p.question}</p></div>}
+
             {videos.map((v) => (
               <Video key={v.youtube} id={v.youtube} title={`${v.entry.title} video`} large caption={<><span><strong>{exhibitNo()}</strong> {v.entry.title} · {v.entry.year}</span><span className="muted">youtube:{v.youtube}</span></>} />
             ))}
@@ -57,7 +76,7 @@ export default function Project(props) {
               </article>
             ))}
 
-            {images.length > 1 && (
+            {!p.exhibits.length && images.length > 1 && (
               <div className="stack">
                 <h2 className="h2">The exhibits</h2>
                 <div className="gallery">
@@ -75,23 +94,23 @@ export default function Project(props) {
           </div>
 
           <aside className="with-aside__side stack-lg">
-            <div className="factsheet">
+            {(p.facts.length > 0 || p.served || p.start || p.url) && <div className="factsheet">
               <div className="factsheet__head">Fact sheet</div>
               <dl className="facts">
-                <div><dt>Served</dt><dd>{p.served ?? '[Who it served]'}</dd></div>
-                <div><dt>Years</dt><dd className="mono">{p.start ?? '[YEAR]'} → {p.end ?? (p.status === 'live' || p.status === 'maintained' ? 'today' : '[END]')}</dd></div>
-                <div><dt>My role</dt><dd>{p.role ?? '[Role]'}</dd></div>
-                <div><dt>Evidence</dt><dd className="mono">{[videos.length && `${videos.length} video`, images.length && `${images.length} images`, docs.length && `${docs.length} documents`].filter(Boolean).join(' · ') || 'To be added'}</dd></div>
+                {p.facts.map((f) => <div key={f.label}><dt>{f.label}</dt><dd>{f.value}</dd></div>)}
+                {!p.facts.length && p.served && <div><dt>Served</dt><dd>{p.served}</dd></div>}
+                {!p.facts.length && p.start && <div><dt>Since</dt><dd className="mono">{p.start}{p.end ? ` → ${p.end}` : ''}</dd></div>}
+                {!p.facts.length && p.role && <div><dt>My role</dt><dd>{p.role}</dd></div>}
                 {p.url && <div><dt>Visit</dt><dd><a href={p.url}>{p.url.replace(/^https?:\/\//, '')} ↗</a></dd></div>}
               </dl>
-            </div>
+            </div>}
 
             {lineage.length > 1 && (
               <div className="stack-sm">
                 <h2 className="kicker red">Lineage</h2>
                 {lineage.map((l, i) => (
                   i === here
-                    ? <div key={l.slug} className="lineage-card is-here"><span className="mono">You are here · {l.start ?? '[YEAR]'}</span><strong>{l.title}</strong></div>
+                    ? <div key={l.slug} className="lineage-card is-here"><span className="mono">You are here · {l.start ?? ''}</span><strong>{l.title}</strong></div>
                     : <Link key={l.slug} to={l.path} className="lineage-card"><span className="mono muted">{i < here ? '← Came from' : 'Led to →'} · {l.start ?? 'today'}</span><strong>{l.title}</strong></Link>
                 ))}
               </div>
@@ -122,6 +141,7 @@ export default function Project(props) {
           </div></div>
         </section>
       )}
+      <Closing {...props.closing} />
     </Page>
   );
 }

@@ -1,0 +1,25 @@
+{
+  "slug": "ez-info",
+  "title": "EZ-Info",
+  "publish": "published",
+  "status": "archived",
+  "years": {
+    "start": 1999,
+    "end": null
+  },
+  "summary": "An online guide to the organizations, businesses and programs of Boston’s Empowerment Zone, from Chinatown to Mattapan. We discussed taking the project national if Al Gore won the presidency.",
+  "cardSummary": "Eight Boston neighborhoods. One search box.",
+  "image": "images/cover/ezgore.jpg",
+  "imageAlt": "The EZ-Info welcome screen for Boston’s Empowerment Zone, above a photo of Ken Granderson shaking hands with Vice President Al Gore",
+  "imageFit": "contain",
+  "receipt": {
+    "line": "Eight Boston neighborhoods. One search box.",
+    "text": "An online guide to the organizations, businesses and programs of Boston’s Empowerment Zone, from Chinatown to Mattapan. We discussed taking the project national if Al Gore won the presidency.",
+    "caption": "The EZ-Info welcome screen, and me with Vice President Al Gore.",
+    "narrow": true,
+    "since": false
+  },
+  "highlights": [
+    "1999/ezinfo"
+  ]
+}

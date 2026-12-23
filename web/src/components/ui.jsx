@@ -62,7 +62,7 @@ export function Needs({ items }) {
 }
 
 export function Years({ start, end, ongoing }) {
-  if (start == null) return <span className="mono">[YEAR]{ongoing ? ' →' : ''}</span>;
+  if (start == null) return null;
   return <span className="mono">{start}{end ? `–${end}` : ongoing ? ' →' : ''}</span>;
 }
 
@@ -81,7 +81,8 @@ export function Placeholder({ children, className = '' }) {
 }
 
 // Thumbnail first; the YouTube player only loads when someone taps it.
-export function Video({ id, title, caption, large }) {
+export function Video({ id, title, caption, large, poster }) {
+  const href = useHref();
   const [playing, setPlaying] = useState(false);
   return (
     <figure className="video">
@@ -100,7 +101,7 @@ export function Video({ id, title, caption, large }) {
             aria-label={`Play video: ${title}`}
             onClick={(e) => { e.preventDefault(); setPlaying(true); }}
           >
-            <img src={`https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" />
+            <img src={poster ? href(poster) : `https://i.ytimg.com/vi/${id}/hqdefault.jpg`} alt="" loading="lazy" />
             <span className={`video__play${large ? ' video__play--lg' : ''}`} aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M7 4l13 8-13 8z" fill="currentColor"></path></svg>
             </span>
@@ -173,5 +174,24 @@ export function ProjectCard({ p, big }) {
         {p.served && <span className="card__foot">Served: {p.served}</span>}
       </span>
     </Link>
+  );
+}
+
+// The sign-off under the home and project pages.
+export function Closing({ title, text, button, line, email, image, imageAlt }) {
+  const href = useHref();
+  return (
+    <section className="cv-closing">
+      <div className="wrap cv-closing__grid">
+        <div className="stack">
+          <span className="cv-bar" aria-hidden="true"></span>
+          <h2 className="cv-h2">{title}</h2>
+          <p className="cv-what">{text}</p>
+          <p><a className="btn btn--red" href={`mailto:${email}`}>{button}</a></p>
+          <p className="kicker">{line}</p>
+        </div>
+        <img src={href(image)} alt={imageAlt} width="600" height="795" loading="lazy" />
+      </div>
+    </section>
   );
 }

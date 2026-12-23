@@ -137,6 +137,7 @@ function common(pages) {
     name: site.name,
     nav: nav(pages),
     motto: site.motto,
+    closing: { ...site.closing, email: site.connect.email },
     links: site.links.filter((l) => l.url || MODE === 'preview')
   };
 }
@@ -164,33 +165,23 @@ export function routes() {
   const list = [];
 
   const flagship = work.find((w) => w.flagship);
-  const proof = work
-    .filter((w) => w.proof && w.years?.start)
-    .sort((a, b) => a.years.start - b.years.start)
-    .map((w) => ({ year: w.years.start, title: w.proofTitle || w.title, text: w.proof, path: workPath(w.slug) }));
+  const receipts = work
+    .filter((w) => w.receipt && !w.flagship)
+    .sort((x, y) => x.years.start - y.years.start)
+    .map((w) => ({ slug: w.slug, title: w.title, year: w.years.start, image: w.image, imageAlt: w.imageAlt, path: workPath(w.slug), ...w.receipt }));
 
   list.push({
     path: '',
     page: 'Home',
-    title: `${site.name}: ${site.hero.lead} ${site.hero.accent}`,
-    description: `${site.hero.lead} ${site.hero.accent} ${site.hero.intro}`,
+    title: `${site.name}: Unapologetically Black Technology`,
+    description: site.hero.mission,
     props: {
       ...base,
-      tagline: site.tagline,
       hero: site.hero,
-      flagship: flagship && {
-        ...workSummary(flagship),
-        summary: flagship.summary,
-        place: flagship.place || null,
-        platform: flagship.platform || null,
-        url: flagship.url || null,
-        lineage: lineageChain(flagship.slug).filter((l) => l.slug !== flagship.slug)
-      },
-      doors: site.doors.map((d) => ({ ...d, path: pages.has(d.page) ? pagePath(d.page) : null })),
-      proof,
-      entryCount,
       video: site.video,
-      connect: { title: site.connect.title, text: site.connect.text }
+      receipts: { ...site.receipts, items: receipts },
+      flagship: flagship && { ...flagship.receipt, title: flagship.title, year: flagship.years.start, image: flagship.image, imageAlt: flagship.imageAlt, path: workPath(flagship.slug) },
+      routes: site.routes.filter((r) => pages.has(r.page)).map((r) => ({ ...r, path: pagePath(r.page) }))
     }
   });
 
@@ -225,6 +216,11 @@ export function routes() {
           role: w.role ?? null,
           url: w.url || null,
           features: w.features || [],
+          quote: w.quote || null,
+          facts: w.facts || [],
+          sections: w.sections || [],
+          exhibits: w.exhibits || [],
+          question: w.question || null,
           needs: MODE === 'preview' ? w.needs || [] : [],
           verify: MODE === 'preview' ? w.verify || [] : []
         },
