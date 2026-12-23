@@ -1,14 +1,15 @@
 // Writes one static HTML file per route into dist/site, ready to copy over the legacy site.
 // Every page is complete HTML (readable without JavaScript); the bundle then makes it interactive.
+import { fileURLToPath, pathToFileURL } from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const root = path.dirname(new URL(import.meta.url).pathname);
+const root = path.dirname(fileURLToPath(import.meta.url));
 const out = path.join(root, 'dist/site');
 const manifest = JSON.parse(fs.readFileSync(path.join(root, 'dist/client/.vite/manifest.json'), 'utf8'));
 const entry = manifest['src/entry-client.jsx'];
-const { pages, MODE } = await import(path.join(root, 'dist/server/entry-server.js'));
-const { themeBootScript } = await import(path.join(root, 'src/themes.js'));
+const { pages, MODE } = await import(pathToFileURL(path.join(root, 'dist/server/entry-server.js')).href);
+const { themeBootScript } = await import(pathToFileURL(path.join(root, 'src/themes.js')).href);
 
 const esc = (s) => String(s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 // JSON inside <script> must not be able to close the tag.

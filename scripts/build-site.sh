@@ -11,6 +11,8 @@
 #
 # Usage: scripts/build-site.sh [output-folder]   (default: _site)
 set -euo pipefail
+# Windows (Git Bash) usually has "python", not "python3"; the Store alias named python3 does not run.
+if python3 -c "" >/dev/null 2>&1; then PY=python3; else PY=python; fi
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SRC="$ROOT/KenGranderson"
@@ -33,7 +35,7 @@ npm run build --prefix "$ROOT/web"
 cp -a "$ROOT/web/dist/site/." "$OUT/"
 
 fail=0
-python3 -m json.tool "$OUT/highlights.json" >/dev/null || { echo "FAIL highlights.json is not valid JSON"; fail=1; }
+"$PY" -m json.tool "$OUT/highlights.json" >/dev/null || { echo "FAIL highlights.json is not valid JSON"; fail=1; }
 # Every local src/href in every page must exist (paths are relative to the page's own folder).
 while IFS= read -r page; do
   dir="$(dirname "$page")"
@@ -44,7 +46,7 @@ done < <(find "$OUT" -maxdepth 4 -name '*.html' -not -path '*/capri-service-manu
 missing=0
 while IFS= read -r ref; do
   [[ -e "$OUT/$ref" ]] || { echo "WARN highlights.json names missing image $ref"; missing=$((missing + 1)); }
-done < <(python3 -c 'import json,sys
+done < <("$PY" -c 'import json,sys
 for year in json.load(open(sys.argv[1])).values():
     for item in year:
         for u in item.get("mediaUrls", []):
