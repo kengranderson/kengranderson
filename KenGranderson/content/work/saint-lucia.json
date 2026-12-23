@@ -19,5 +19,28 @@
     "narrow": false,
     "since": false
   },
-  "highlights": []
+  "highlights": [
+    "2014/stlucia"
+  ],
+  "place": "Saint Lucia",
+  "role": "Sole architect, developer and support",
+  "served": "The Government of Saint Lucia and its 180,000 citizens",
+  "facts": [
+    {
+      "label": "Where",
+      "value": "Saint Lucia"
+    },
+    {
+      "label": "Launched",
+      "value": "2014"
+    },
+    {
+      "label": "My role",
+      "value": "Sole architect, developer and support"
+    },
+    {
+      "label": "Served",
+      "value": "The Government of Saint Lucia and its 180,000 citizens"
+    }
+  ]
 }

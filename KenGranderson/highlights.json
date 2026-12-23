@@ -545,16 +545,16 @@
       ]
     }
   ],
-  "2013": [
+  "2014": [
     {
       "hash": "stlucia",
       "title": "Government of Saint Lucia Web Site",
-      "subTitle": "The offical web site of the Government of Saint Lucia",
+      "subTitle": "The official web site of the Government of Saint Lucia",
       "description": "The GOSL web site enables the Government of Saint Lucia to deliver timely and accurate information regarding government announcements, forms and national news to its 180,000 citizens.  Before the web site, residents would often risk 90-minute bus rides from one end of the island to the other to discover that a government office was closed that day.",
       "mediaUrls": [
         "images/highlights/stlucia.png"
       ],
-      "postscript": "I am the sole architect, developer and support person for the site since its launch in 2013."
+      "postscript": "I am the sole architect, developer and support person for the site since its launch in 2014."
     }
   ],
   "2017": [
