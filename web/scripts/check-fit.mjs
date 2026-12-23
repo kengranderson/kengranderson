@@ -5,6 +5,7 @@
 // THEMES=poster,kente npm run check:fit   checks only those themes (default: all of src/themes.js).
 // Needs Playwright with Chromium (preinstalled in Claude Code cloud sessions; elsewhere:
 // npm i -D playwright && npx playwright install chromium).
+import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
 import http from 'node:http';
 import path from 'node:path';
@@ -13,15 +14,15 @@ import { createRequire } from 'node:module';
 const require = createRequire(import.meta.url);
 const { chromium } = require('playwright');
 
-const root = path.resolve(process.argv[2] || path.join(path.dirname(new URL(import.meta.url).pathname), '../../_site'));
+const root = path.resolve(process.argv[2] || path.join(path.dirname(fileURLToPath(import.meta.url)), '../../_site'));
 const WIDTHS = [360, 390, 768, 1024, 1440];
-const { THEMES, STORAGE_KEY } = await import(path.join(path.dirname(new URL(import.meta.url).pathname), '../src/themes.js'));
+const { THEMES, STORAGE_KEY } = await import(new URL('../src/themes.js', import.meta.url));
 const themes = process.env.THEMES ? process.env.THEMES.split(',') : THEMES.map((t) => t.id);
 const HEADINGS = 'h1, h2, h3, .display, .door__title, .card__title, .tl-year__label, .pullquote p, .intent__title, .signage__text, .lineage__title, .lineage-card strong, .row__title, .features strong, .plaque__title, .brand__name, .site-footer__motto > span';
 
 // Every page the React build wrote: read from web/dist/site, so new sections are checked automatically.
 function routes() {
-  const site = path.join(path.dirname(new URL(import.meta.url).pathname), '../dist/site');
+  const site = path.join(path.dirname(fileURLToPath(import.meta.url)), '../dist/site');
   const out = [];
   const walk = (dir, rel) => {
     for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

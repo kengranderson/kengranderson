@@ -2,12 +2,13 @@
 // and that src/themes.js and site.css list the same themes. Runs before every build.
 //
 // Usage: npm run check:contrast
+import { fileURLToPath } from 'node:url';
 import fs from 'node:fs';
 import path from 'node:path';
 
-const here = path.dirname(new URL(import.meta.url).pathname);
+const here = path.dirname(fileURLToPath(import.meta.url));
 const css = fs.readFileSync(path.join(here, '../src/site.css'), 'utf8');
-const { THEMES, DEFAULT_THEME } = await import(path.join(here, '../src/themes.js'));
+const { THEMES, DEFAULT_THEME } = await import(new URL('../src/themes.js', import.meta.url));
 
 // [foreground, background, minimum ratio, where it shows up]
 const PAIRS = [
